@@ -20,9 +20,12 @@ La siguiente imagen muestra el diagrama de flujo del programa.
 
 <p align="justify">
 Para cumplir con el objetivo de ancho de banda de 1 KHz, se introduce una interrupción por tiempo cada 0.5 ms (1 / 2*fmax, según el teorema de Nyquist) que le asigna el valor de 1 a una bandera. El valor de esta bandera se verifica antes de ejecutar el código principal, de manera que el muestreo y conversión de la data, entramado y envío por puerto serial solo se ejecute cuando la bandera tenga el valor de 1. Luego de la ejecución de código principal, se le asigna el valor 0 a la bandera.
+</p>
 
+<p align="justify">
 Adicionalmente, se configuró un LED de la tarjeta DEMOQE128 (puerto PTC0) para que se encendiera y se apagara cada vez que se activara la interrupción periódica. La siguiente imagen muestra el diagrama de flujo de la interrupción periódica.
 </p>
+
 <p align="center">
   <img width="197" height="300" src="https://github.com/adgp97/BOB/blob/master/Wiki/Interrupciones.png">
 </p>
