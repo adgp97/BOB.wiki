@@ -14,7 +14,7 @@ Se utilizaron los siguientes componentes de la librería de Processor Expert:
 <li><b>ADC</b>: conversor analógico/digital.</li>
 Canal analógico 0 y 1 a los puertos PTA0 y PTA1, respectivamente; resolución de 12 bits y tiempo de conversión 5.75 us.
 <li><b>AsynchroSerial</b>: comunicación serial asíncrona. Ancho del buffer de salida de 8 bytes, tasa de baudios 115200.</li>
-<li><b>BitIO</b>: entrada/salida de un bit. Puertos PTA6 y PTA7 configurados como entrada y asignados a los canales digitales D0 y D1, puerto PTC0 configurado como salida (LED parpadeante). El microcontrolador opera con lógica negativa.</li>
+<li align="justify"><b>BitIO</b>: entrada/salida de un bit. Puertos PTA6 y PTA7 configurados como entrada y asignados a los canales digitales D0 y D1, puerto PTC0 configurado como salida (LED parpadeante). El microcontrolador opera con lógica negativa.</li>
 <li><b>TimerInt</b>: interrupción periódica. Período de interrupción de 0.5 ms.</li>
 </p>
 
