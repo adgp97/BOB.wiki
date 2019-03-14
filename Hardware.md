@@ -2,7 +2,7 @@
 Para los canales ***analógicos***, se implementó un circuito te protección como el que se muestra a continuación.
 
 <p align="center">
-  <img width="534" height="225" src="https://github.com/adgp97/BOB/blob/master/Wiki/Analogico.PNG">
+  <img src="https://github.com/adgp97/BOB/blob/master/Wiki/Analogico.PNG">
 </p>
 
 <p align="justify">
@@ -11,8 +11,8 @@ El circuito consta de un buffer realizado a partir de uno de los 4 op amps del i
 
 Para los canales ***digitales***, se implementó un circuito de protección como el que se muestra a continuación.
 
-<p aling="center">
-  <img width="582" height="132" src="https://github.com/adgp97/BOB/blob/master/Wiki/Digital.PNG">
+<p align="center">
+  <img src="https://github.com/adgp97/BOB/blob/master/Wiki/Digital.PNG">
 </p>
 
 <p align="justify">
@@ -22,7 +22,7 @@ El circuito consta de una compuerta NOT obtenida a través del integrado 7404 de
 Para la ***alimentación*** de los circuitos integrados, se utiliza un circuito regulador como el que se muestra a continuación.
 
 <p align="center">
-  <img width="597" height="120" src="https://github.com/adgp97/BOB/blob/master/Wiki/Regulador.PNG"
+  <img src="https://github.com/adgp97/BOB/blob/master/Wiki/Regulador.PNG">
 </p>
 
 <p align="justify">
