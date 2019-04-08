@@ -73,7 +73,7 @@ void startReceiving(dataSerial){
 }
 ```
 
-# Interfaz Grafica
+# Interfaz Gráfica
 <p align="justify">
 La interfaz gráfica se llevo a cabo utilizando la librería PyQt5 y Matplotlib. Esta interfaz realiza un procesado de los datos adquiridos a través de la librería de comunicación para luego graficarlos utilizando Matplotlib. 
 Al primer momento de inicio, se adquieren 2000 datos (16kB). Luego, y con el propósito de realizar el gráfico en tiempo real se particionó la gráfica, de tal manera que se adquieren 300 datos (2.4kB) cada 2.5ms para lograr actualizar todos los datos en 16.66ms (equivalente a 60Hz). 
