@@ -1,3 +1,7 @@
+# Requisitos del sistema
+* Sistema operativo: Linux
+* Python. Librerías Numpy, Matplotlib, PyQt5, PySerial.
+
 # Comunicación Serial
 La librería de comunicación con el microcontrolador com.py contiene las siguientes funciones: 
 * convertDigital: Utilizada para convertir la data entrante en valores de 3V (1) y 0V (0).
