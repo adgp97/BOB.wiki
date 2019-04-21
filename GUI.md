@@ -1,5 +1,5 @@
 # Requisitos del sistema
-* Sistema operativo: Linux
+* Sistema operativo: Linux (probado en Manjaro)
 * Python. Librerías Numpy, Matplotlib, PyQt5, PySerial.
 
 # Comunicación Serial
