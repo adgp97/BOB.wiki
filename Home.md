@@ -1,4 +1,1 @@
-Osciloscipio digital de ancho de banda de 1 KHz
-* Características del osciloscopio, poner el id del micro
-* Para crear, compilar y quemar el proyecto se usa CodeWarrior
-* Foto de la interfaz gráfica (?)
+Osciloscipio digital de ancho de banda de 1 KHz (2000 Samples/s), utilizando la tarjeta de adquisición DEMOQE128 la cual usa el microcontrolador MC9S08QE128.
